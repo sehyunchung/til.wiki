@@ -6,5 +6,5 @@
 ```
 ||beginIndex | endIndex|
 |---|---|---|
-|음수일 경우|str.length + beginIndex로 취급함|str.length + endIndex로 취급함|
-|str.length와 같거나 클 경우|빈 문자열을 반환함|str.length와 같은 결과|
+|음수일 경우|str.length + beginIndex로 취급|str.length + endIndex로 취급|
+|str.length와 같거나 클 경우|빈 문자열을 반환|str.length와 같은 결과|
