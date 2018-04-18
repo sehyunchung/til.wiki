@@ -1,1 +1,1 @@
-String Methods
+[String Methods](https://github.com/sxhyxnchxng/til/wiki/Javascript-String-Methods)
